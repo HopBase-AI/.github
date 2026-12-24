@@ -11,7 +11,8 @@
   <a href="https://hop-base.com/models">Model catalog</a> ·
   <a href="https://hop-base.com/pricing">Pricing</a> ·
   <a href="https://hop-base.com/en/docs">Docs</a> ·
-  <a href="https://hop-base.com/llms.txt">llms.txt</a>
+  <a href="https://hop-base.com/llms.txt">llms.txt</a> ·
+  <a href="https://api.hop-base.com/login">Console login</a>
 </p>
 
 ---
@@ -40,6 +41,20 @@ Get a key at [api.hop-base.com](https://api.hop-base.com/login). Model availabil
 ### Works with
 
 [OpenCode](https://hop-base.com/en/docs/tools/opencode) · [Vercel AI SDK](https://hop-base.com/en/docs/tools/vercel-ai-sdk) · [LiteLLM](https://hop-base.com/en/docs/tools/litellm) · [Claude Code](https://hop-base.com/en/docs) · [Dify plugin](https://github.com/victor-zzh/dify-plugin-hopbase)
+
+### Official repositories
+
+- **[HopBase-AI/hopbase-mcp](https://github.com/HopBase-AI/hopbase-mcp)** — Official read-only MCP server (`com.hop-base/mcp`) for models, limits, docs search, balance, key info, and usage. Use the hosted Streamable HTTP endpoint `https://api.hop-base.com/mcp` or the zero-dependency stdio bridge. [Get an API key](https://api.hop-base.com/login).
+- **[HopBase-AI/llm-api-pricing](https://github.com/HopBase-AI/llm-api-pricing)** — Machine-readable official vendor list prices (USD) in JSON and CSV (data under [CC BY 4.0](https://github.com/HopBase-AI/llm-api-pricing/blob/main/LICENSE-DATA), scripts MIT), built from the public endpoint `GET https://api.hop-base.com/api/v1/models/pricing`. Also see [hop-base.com/pricing](https://hop-base.com/pricing).
+
+### Practical tools for evaluating and troubleshooting APIs
+
+> **Disclosure:** HopBase-AI is HopBase's official GitHub organization. The four tools below are built and maintained by [@detongz](https://github.com/detongz) in collaboration with HopBase and are currently hosted under his personal account (`detongz/*`), not `HopBase-AI`; they are affiliated ecosystem tools shared to help users compare video API costs, benchmark gateway behavior, and integrate faster. HopBase API usage is metered and billed to the account; create or manage keys at `https://api.hop-base.com/login`.
+
+- **[video-api-cost-calculator](https://github.com/detongz/video-api-cost-calculator)** — Interactive AI video API cost calculator and Python CLI comparing 38 live models across Seedance, Kling, Wan, HappyHorse, and MiniMax Hailuo. *(Affiliated tool by @detongz.)* [Open HopBase console](https://api.hop-base.com/login)
+- **[video-api-arena](https://github.com/detongz/video-api-arena)** — Side-by-side AI video API spec, cost, and payload comparator, plus a BYOK blind A/B runner for 38 live models. *(Affiliated tool by @detongz.)* [Open HopBase console](https://api.hop-base.com/login)
+- **[llm-gateway-429-bench](https://github.com/detongz/llm-gateway-429-bench)** — Zero-dependency CLI to verify LLM gateway TTFT, SSE streaming, 429 failover behavior, and multi-model agent configs. *(Affiliated tool by @detongz.)* [Open HopBase console](https://api.hop-base.com/login)
+- **[hopbase-api-skill](https://github.com/detongz/hopbase-api-skill)** — Installable Agent Skill (`SKILL.md`) for Claude Code, Codex CLI, Cursor, and OpenCode to integrate and troubleshoot the HopBase API. *(Affiliated tool by @detongz.)* [Open HopBase console](https://api.hop-base.com/login)
 
 ### Contact
 
